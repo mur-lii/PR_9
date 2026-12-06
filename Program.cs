@@ -139,6 +139,7 @@ namespace PR_9
                     if (answer == "да")
                     {
                         answerA = true;
+                        Console.Clear();
                     }
                     else if (answer == "нет")
                     {
